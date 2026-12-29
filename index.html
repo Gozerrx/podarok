@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Для Вари</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Noto+Sans&family=Noto+Sans+Lao&family=Noto+Color+Emoji&family=Noto+Sans+Arabic&family=Noto+Sans+Armenian&family=Noto+Sans+Bengali&family=Noto+Sans+Devanagari&family=Noto+Sans+Ethiopic&family=Noto+Sans+Georgian&family=Noto+Sans+Gujarati&family=Noto+Sans+Gurmukhi&family=Noto+Sans+Hebrew&family=Noto+Sans+JP&family=Noto+Sans+KR&family=Noto+Sans+Kannada&family=Noto+Sans+Khmer&family=Noto+Sans+Malayalam&family=Noto+Sans+Myanmar&family=Noto+Sans+SC&family=Noto+Sans+Sinhala&family=Noto+Sans+Tamil&family=Noto+Sans+Telugu&family=Noto+Sans+Thai&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Экран 1: конверт -->
+  <section id="envelope-screen" class="screen active">
+    <div id="envelope">
+      <div class="env-back"></div>
+      <div class="env-paper"></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="bow">
+        <i class="loop left"></i><i class="loop right"></i>
+        <i class="tail left"></i><i class="tail right"></i>
+        <i class="knot"></i>
+      </div>
+    </div>
+    <p class="hint">нажми на конверт</p>
+  </section>
+
+  <!-- Экран 2: письмо -->
+  <section id="letter-screen" class="screen">
+    <div class="letter">
+      <span class="deco d1">♡</span><span class="deco d2">✦</span>
+      <span class="deco d3">✧</span><span class="deco d4">♡</span>
+      <span class="deco d5">✦</span><span class="deco d6">♡</span>
+      <p>Варя, я очень надеюсь что мы сможем увидеться в этом году до лагеря. Ты правда самый лучший человек и я тебе очень благодарен за все. Я так скучаю и жду нашей встречи, что сделал это для тебя. Нажми на "Открыть подарок".</p>
+      <button id="open-gift" type="button">Открыть подарок</button>
+    </div>
+  </section>
+
+  <!-- Экран 3: сердце -->
+  <section id="heart-screen" class="screen">
+    <div id="heart3d"></div>
+    <div id="love">I love you</div>
+  </section>
+
+  <!-- Пасхалка -->
+  <div id="egg">
+    <p>С Новым годом, Варечка. Ты мой лучший подарок на Новый год🩷</p>
+  </div>
+
+  <div id="garland"></div>
+  <canvas id="fx"></canvas>
+
+  <!-- Библиотеки для 3D (загружаются из интернета) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="app.js"></script>
+  <script src="heart.js"></script>
+</body>
+</html>
